@@ -1,0 +1,3 @@
+# test-proj
+
+Repository initialized.
